@@ -20,3 +20,4 @@ which adds Workflow, Ask and Setup.
 | [Handoff](members/scoville-handoff/README.md) | Transfers the work state, not the whole conversation. |
 | [Project Context Cleanup](members/scoville-project-context-cleanup/README.md) | Adds and revises project rules without losing what made them useful. |
 | [Skillwriter](members/scoville-skillwriter/README.md) | Writes and reviews Skills and reusable prompts for current frontier models. |
+| [Clear Prose](members/scoville-clear-prose/README.md) | Writes German and English text that you follow on the first reading. |
