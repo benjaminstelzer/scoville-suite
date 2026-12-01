@@ -238,6 +238,7 @@
         "development/readme/scoville-plan/install.md",
         "shared:scoville-models.md",
         "shared:scoville-install.md",
+        "development/readme/scoville-plan/limitations.md",
         "development/readme/scoville-plan/background.md",
         {
           "source": "shared:member-development-inline.md",
@@ -829,7 +830,7 @@
     {
       "name": "scoville-ask-for-codex",
       "repository": "benjaminstelzer/scoville-ask-for-codex",
-      "availability": "For Codex"
+      "availability": "Scoville Ask gets independent advice from the advisers you choose. It runs in Codex and is installed on its own."
     }
   ],
   "layout": "suite"
