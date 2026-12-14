@@ -1,10 +1,9 @@
 ## Deprecated
 
-These Skills are retired. In testing, they didn't do enough better than
-current frontier models to be worth maintaining.
+I've retired four Skills. In my tests, **Scoville Scribe Anti-AI-Slop**
+and **Scoville Design Anti-AI-Slop** added too little to what current
+models could already do.
 
-- **Scoville Scribe Anti-AI-Slop** - **Scoville Design Anti-AI-Slop**
-- **Scoville Research:** It didn't reach the quality I expect, and good
-  research tools already exist.
-- **Scoville Brainstorm:** It didn't reach the quality I expect, and good
-  tools for ideation already exist.
+**Scoville Research** and **Scoville Brainstorm** didn't give me the
+results I wanted. There are already good tools for research and for
+developing ideas.

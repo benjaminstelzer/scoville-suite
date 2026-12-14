@@ -1,23 +1,25 @@
 # Scoville Suite
 
-Scoville helps your agent plan work, write code, improve interfaces and carry
-unfinished tasks into the next conversation. The Skills keep the goal, the
-project's conventions and the verified results in view.
+You ask an agent to fix a bug. It writes a patch, runs the tests and
+reports success. Did any of those tests actually cover the bug?
 
-Scoville is the scale for chili heat. These Skills aim for sharper work and
-less diluted context. Adding more instructions is easy. Keeping the useful
-ones is the point.
+Scoville helps the agent check the case you reported. If the work takes
+several sessions, you can keep the decisions in the repository and give
+the next agent a short account of what's still open.
 
-This edition is for Claude Code and other Agent Skills hosts. For Codex desktop
-there is [Scoville Suite for Codex Mainloop](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop),
-which adds Workflow, Ask and Setup.
+Use this edition with Claude Code or another Agent Skills host. For Codex
+desktop, use [Scoville Suite for Codex Mainloop](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop).
+It also includes Workflow, Ask and Setup.
+
+Scoville measures chili heat. Adding more instructions to an agent is
+easy. Figuring out which ones actually help takes a little longer.
 
 | Skill | What it does |
 | --- | --- |
-| [Code](members/scoville-code/README.md) | Keeps implementation, debugging and review tied to the result you asked for. |
-| [Plan](members/scoville-plan/README.md) | Keeps goals, decisions and progress in the repository so longer work survives the next conversation. |
+| [Code](members/scoville-code/README.md) | Finds the cause of a bug, implements changes and checks the result. |
+| [Plan](members/scoville-plan/README.md) | Records what you've decided, what you've finished and what's still open. |
 | [UI](members/scoville-ui/README.md) | Builds and audits interfaces with the project's framework and design system. |
-| [Handoff](members/scoville-handoff/README.md) | Transfers the work state, not the whole conversation. |
+| [Handoff](members/scoville-handoff/README.md) | Gives you a prompt to continue unfinished work in another chat. |
 | [Project Context Cleanup](members/scoville-project-context-cleanup/README.md) | Adds and revises project rules without losing what made them useful. |
-| [Skillwriter](members/scoville-skillwriter/README.md) | Writes and reviews Skills and reusable prompts for current frontier models. |
+| [Skillwriter](members/scoville-skillwriter/README.md) | Helps you write and review Skills and reusable prompts. |
 | [Clear Prose](members/scoville-clear-prose/README.md) | Writes German and English text that you follow on the first reading. |

@@ -1,4 +1,4 @@
 ## Install
 
-Needs an Agent Skills host with filesystem access and its Skill Creator: OpenAI's in Codex or Anthropic's in Claude Code. A standalone prompt needs no
-Skill Creator.
+To work on a Skill, the agent needs file access and the Skill Creator
+for your host. Use OpenAI's in Codex or Anthropic's in Claude Code. For a standalone prompt, you can skip Skill Creator.

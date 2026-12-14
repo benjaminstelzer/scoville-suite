@@ -1,36 +1,39 @@
 # Scoville Suite
 
-Scoville helps your agent plan work, write code, improve interfaces and carry
-unfinished tasks into the next conversation. The Skills keep the goal, the
-project's conventions and the verified results in view.
+You ask an agent to fix a bug. It writes a patch, runs the tests and
+reports success. Did any of those tests actually cover the bug?
 
-Scoville is the scale for chili heat. These Skills aim for sharper work and
-less diluted context. Adding more instructions is easy. Keeping the useful
-ones is the point.
+Scoville helps the agent check the case you reported. If the work takes
+several sessions, you can keep the decisions in the repository and give
+the next agent a short account of what's still open.
 
-This edition is for Claude Code and other Agent Skills hosts. For Codex desktop
-there is [Scoville Suite for Codex Mainloop](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop),
-which adds Workflow, Ask and Setup.
+Use this edition with Claude Code or another Agent Skills host. For Codex
+desktop, use [Scoville Suite for Codex Mainloop](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop).
+It also includes Workflow, Ask and Setup.
+
+Scoville measures chili heat. Adding more instructions to an agent is
+easy. Figuring out which ones actually help takes a little longer.
 
 | Skill | What it does |
 | --- | --- |
-| [Code](members/scoville-code/README.md) | Keeps implementation, debugging and review tied to the result you asked for. |
-| [Plan](members/scoville-plan/README.md) | Keeps goals, decisions and progress in the repository so longer work survives the next conversation. |
+| [Code](members/scoville-code/README.md) | Finds the cause of a bug, implements changes and checks the result. |
+| [Plan](members/scoville-plan/README.md) | Records what you've decided, what you've finished and what's still open. |
 | [UI](members/scoville-ui/README.md) | Builds and audits interfaces with the project's framework and design system. |
-| [Handoff](members/scoville-handoff/README.md) | Transfers the work state, not the whole conversation. |
+| [Handoff](members/scoville-handoff/README.md) | Gives you a prompt to continue unfinished work in another chat. |
 | [Project Context Cleanup](members/scoville-project-context-cleanup/README.md) | Adds and revises project rules without losing what made them useful. |
-| [Skillwriter](members/scoville-skillwriter/README.md) | Writes and reviews Skills and reusable prompts for current frontier models. |
+| [Skillwriter](members/scoville-skillwriter/README.md) | Helps you write and review Skills and reusable prompts. |
 | [Clear Prose](members/scoville-clear-prose/README.md) | Writes German and English text that you follow on the first reading. |
 
 ## Install
 
-The bundled helpers need Python 3.11+ - without it,
-the affected step stops and says so.
+The bundled helpers need
+Python 3.11 or later. If Python is missing, the agent stops at the step
+that needs it and tells you why.
 
 Use `gpt-6.2-sol` or Claude Opus 5.5 at medium reasoning effort or higher. Below
 that, steps get skipped more often.
 
-Ask your agent host:
+Give your agent this request.
 
 ```text
 Install and enable the complete suite for all my projects from the packages/ directory of https://github.com/benjaminstelzer/scoville-suite.
@@ -44,8 +47,8 @@ standalone and suite copies of the same Skill.
 
 ### Upgrading
 
-Replace the installed copies with the complete packages of the suite you
-chose. Your project settings and unrelated Skills stay.
+Update all the Skills in your edition together. Keep your project settings
+and leave unrelated Skills in place.
 
 ### Additional Scoville Skills
 
@@ -62,23 +65,21 @@ and whether the host discovers the Skill.
 
 ## Background
 
-Scoville grew from a frustrating pattern in real software projects: an agent
-could follow plenty of rules and still lose the goal between planning,
-implementation and review. Every idea is tested and then used in real
-workflows on large projects, and what those show goes into the next revision.
-The [development notes](https://github.com/benjaminstelzer/scoville-suite/blob/main/docs/README.md)
-tell the longer story.
+I started building these Skills because an agent could follow every rule
+I gave it and still miss the point of the task. I try changes in my own
+projects and turn recurring problems into test cases. The
+[development notes](https://github.com/benjaminstelzer/scoville-suite/blob/main/docs/README.md)
+explain which ideas helped and which ones mostly added work.
 
 ## Deprecated
 
-These Skills are retired. In testing, they didn't do enough better than
-current frontier models to be worth maintaining.
+I've retired four Skills. In my tests, **Scoville Scribe Anti-AI-Slop**
+and **Scoville Design Anti-AI-Slop** added too little to what current
+models could already do.
 
-- **Scoville Scribe Anti-AI-Slop** - **Scoville Design Anti-AI-Slop**
-- **Scoville Research:** It didn't reach the quality I expect, and good
-  research tools already exist.
-- **Scoville Brainstorm:** It didn't reach the quality I expect, and good
-  tools for ideation already exist.
+**Scoville Research** and **Scoville Brainstorm** didn't give me the
+results I wanted. There are already good tools for research and for
+developing ideas.
 
 ## Developer links
 

@@ -1,4 +1,4 @@
-Ask your agent host:
+Give your agent this request.
 
 ```text
 Install and enable the complete suite for all my projects from the packages/ directory of {{ include: suite.repository }}.
@@ -12,5 +12,5 @@ standalone and suite copies of the same Skill.
 
 ### Upgrading
 
-Replace the installed copies with the complete packages of the suite you
-chose. Your project settings and unrelated Skills stay.
+Update all the Skills in your edition together. Keep your project settings
+and leave unrelated Skills in place.
