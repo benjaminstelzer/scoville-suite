@@ -52,7 +52,7 @@ Works in Codex and Claude Code. It needs the project's framework tools and
 Python 3.11+ for its bundled helper. Rendered checks need an interface the
 agent can open and operate.
 
-Use `gpt-6.2-sol` or Claude Opus 5.5 at medium reasoning effort or higher. Below
+Use `gpt-6.2-sol` or Claude Opus 5.6 at medium reasoning effort or higher. Below
 that, steps get skipped more often.
 
 It comes with the suite. Install every Skill from

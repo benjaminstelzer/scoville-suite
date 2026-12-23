@@ -13,7 +13,7 @@ bit much, even for me.
 
 ## How it works
 
-By default, Skillwriter writes for Claude Opus 5.5, Claude Fable 5.1+,
+By default, Skillwriter writes for Claude Opus 5.6, Claude Fable 5.1+,
 GPT-6.1 Sol+ and GPT-6 Astra+.
 
 - A review leaves the files untouched. You can see which findings came
@@ -39,7 +39,7 @@ Use Scoville Skillwriter to review this Skill for repetition and unclear activat
 To work on a Skill, the agent needs file access and the Skill Creator
 for your host. Use OpenAI's in Codex or Anthropic's in Claude Code. For a standalone prompt, you can skip Skill Creator.
 
-Use `gpt-6.2-sol` or Claude Opus 5.5 at medium reasoning effort or higher. Below
+Use `gpt-6.2-sol` or Claude Opus 5.6 at medium reasoning effort or higher. Below
 that, steps get skipped more often.
 
 It comes with the suite. Install every Skill from
